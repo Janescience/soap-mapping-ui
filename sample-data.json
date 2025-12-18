@@ -1,0 +1,32 @@
+{
+  "Insured": {
+    "Gender": "MALE",
+    "CitizenId": "1234567890123",
+    "PassportNo": "",
+    "FirstName": "John",
+    "LastName": "Doe",
+    "DateOfBirth": "1990-01-15",
+    "Email": "john.doe@example.com",
+    "PhoneNumber": "0812345678",
+    "Address": {
+      "Street": "123 Main St",
+      "City": "Bangkok",
+      "PostalCode": "10110",
+      "Country": "TH"
+    }
+  },
+  "Policy": {
+    "PolicyNumber": "POL-2024-001",
+    "StartDate": "2024-01-01",
+    "EndDate": "2025-01-01",
+    "PremiumAmount": "15000.00",
+    "Currency": "THB",
+    "PaymentFrequency": "ANNUAL"
+  },
+  "Beneficiary": {
+    "FirstName": "Jane",
+    "LastName": "Doe",
+    "Relationship": "SPOUSE",
+    "Percentage": "100"
+  }
+}
